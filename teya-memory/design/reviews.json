@@ -1,0 +1,62 @@
+{
+  "_comment": "Карточки для /otzyvy.html. Публикуются записи со status=published и непустым text. schema_ok=false — без JSON-LD Review. Компании, фамилии и оценки 1–5 не ставим, пока нет оригинала с согласием.",
+  "_source": "Временные тексты страницы. Живые оригиналы с согласием искать во ВКонтакте https://vk.ru/newyearmagic52.",
+  "_how_to_publish": {
+    "status": "published",
+    "author": "Имя и роль, без фамилии и вывески компании",
+    "consent_to_name": false,
+    "event_type": "корпоратив / ресторан / кафе",
+    "date": "подпись под карточкой, не выдуманный день",
+    "text": "Текст отзыва",
+    "photo": "кадр из архива выездов",
+    "screenshot": "",
+    "rating": null,
+    "schema_ok": false,
+    "source_url": ""
+  },
+  "organization": "Дед Мороз и Снегурочка | Нижний Новгород",
+  "reviews": [
+    {
+      "id": "slot-1",
+      "status": "published",
+      "author": "Марина, HR",
+      "consent_to_name": false,
+      "event_type": "корпоратив",
+      "date": "формат «Выход»",
+      "text": "Нужны были 20–25 минут между подачами: именной тост, зал в кадре, без детского утренника. Надежда сразу сказала окно и сумму. Пара приехала к минуте, микрофон свой, гости сами пошли на общее фото. Чек самозанятого бухгалтерия приняла без вопросов.",
+      "photo": "ded/0mAvSQ0NTjbReWpA2jg2ZBMpRyeShDDnxjEkx6PjNhAOz9OdU922vBLau98z6Opakj9nr59MCssz0MLFY7iLcXxc.jpg?v=real2",
+      "screenshot": "",
+      "rating": null,
+      "schema_ok": false,
+      "source_url": ""
+    },
+    {
+      "id": "slot-2",
+      "status": "published",
+      "author": "Олег, управляющий зала",
+      "consent_to_name": false,
+      "event_type": "ресторан",
+      "date": "формат «Шоу»",
+      "text": "Брали поющих артистов на 30 минут. Куплет живой, не плюс фонограмма из телефона. Зал не встал колом: номер сел между горячим и танцами. Свет пайеток в банкете смотрится дорого, классику тоже предлагали — цена та же. Нам не пришлось вести сценарий за артистов.",
+      "photo": "ded/ZXYykbO-br5yxyg0Q9IWPknMEkEQuMEsDkZTZSVV8eqVJh84vHITd-Cy2zrTBzBHOhueRWzijhuvm5f00KIhFMD9.jpg?v=real2",
+      "screenshot": "",
+      "rating": null,
+      "schema_ok": false,
+      "source_url": ""
+    },
+    {
+      "id": "slot-3",
+      "status": "published",
+      "author": "Ирина, организатор банкета",
+      "consent_to_name": false,
+      "event_type": "кафе",
+      "date": "формат «Встреча гостей»",
+      "text": "Гости шли с улицы сразу к паре у двери, потом номер в зале. Час закрыли без «ещё пять минуточек». Фото с каждым столом не просили — нам хватило порога и общего кадра. Писала Надежде дату и площадку, остальное собрали сами: звук, тайминг, образы.",
+      "photo": "ded/Mbwo7z_crvUczFV99y0T3BjvH0RwleIY0XP-ZnMtNE2s5METzmTFYldH_c4deHcm-yo0_-C2_eRx3k-jkm6wxkrd.jpg?v=real2",
+      "screenshot": "",
+      "rating": null,
+      "schema_ok": false,
+      "source_url": ""
+    }
+  ]
+}
